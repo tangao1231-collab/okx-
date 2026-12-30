@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="AI 期货与加密货币交易策略助手" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <title>AI 交易助手</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- 顶部状态栏 -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">◈</span>
+        <span>AI 交易助手</span>
+      </div>
+      <div class="status" id="connectionStatus">未连接</div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="main">
+      <!-- 策略信号卡片 -->
+      <section class="card signal-card">
+        <div class="card-title">当前策略信号</div>
+        <div class="signal-display" id="signalDisplay">
+          <div class="signal-placeholder">点击下方按钮生成信号</div>
+        </div>
+        <div class="signal-meta" id="signalMeta"></div>
+      </section>
+
+      <!-- 快捷操作 -->
+      <section class="actions">
+        <button class="btn primary" id="btnGenerate">生成趋势信号</button>
+        <button class="btn secondary" id="btnStrategy">查看完整策略</button>
+      </section>
+
+      <!-- AI 对话区 -->
+      <section class="card chat-card">
+        <div class="card-title">AI 策略顾问</div>
+        <div class="chat-messages" id="chatMessages">
+          <div class="message ai">
+            你好！我是你的 AI 交易助手。你可以问我关于趋势策略、入场出场、风险管理的问题。
+          </div>
+        </div>
+        <div class="chat-input-area">
+          <input type="text" id="chatInput" placeholder="输入你的问题..." autocomplete="off" />
+          <button class="btn send" id="btnSend">发送</button>
+        </div>
+      </section>
+
+      <!-- 风险提示 -->
+      <section class="risk-warning">
+        ⚠️ 期货与加密货币交易具有高风险，可能导致本金损失。本工具仅供策略参考，不构成投资建议。
+      </section>
+    </main>
+
+    <!-- 底部导航 -->
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-tab="home">
+        <span class="nav-icon">⌂</span>
+        <span>首页</span>
+      </button>
+      <button class="nav-item" data-tab="strategy">
+        <span class="nav-icon">◈</span>
+        <span>策略</span>
+      </button>
+      <button class="nav-item" data-tab="settings">
+        <span class="nav-icon">⚙</span>
+        <span>设置</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
